@@ -1,0 +1,20 @@
+
+FUTURE UPGRADES ----------------------------------------------------
+2. ability to zoom in (add to Tools tab) on the image to see file better
+3. show raw output of the text
+4. ability to modify raw output, (replace characters, delete characters, change to upper/lower) 
+or reset raw output? probably show user affected words before applying cleaning
+5. ability to teach tesseract failures in OCR?
+6. output readable pdf if desired (in OCR tab) hOCR
+7. recognize handwritten data
+8. train for handwritten data as correction to engine?
+9. add regex builder
+10. clean table data/ fill skipped, etc..
+11. add a how to tab or help tab explaining the application
+12. add support for extended ascii values
+
+
+
+
+
+PROBLEMS -----------------------------------------------------------
